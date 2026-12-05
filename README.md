@@ -1,5 +1,7 @@
 # Panggung Suara: Lab Bernyanyi
 
+![Panggung Suara: Lab Bernyanyi bersama Nuri](thumbnail-840x472.png)
+
 Lab Maya Seni Musik untuk murid SD. Bersama Nuri si burung nuri, murid bereksperimen di lab suara: menebak, mencoba alat, menyimpulkan, lalu menguji. Lima percobaannya membahas napas dan sikap tubuh, tinggi-rendah nada, ketukan dan tempo, serta keras-lembut suara. Di akhir, murid menyanyikan lagu daerah "Gundul-Gundul Pacul" bersama teman.
 
 Mainkan: https://panggungsuara.klikajar.com/
